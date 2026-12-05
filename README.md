@@ -13,6 +13,9 @@ npm start
 
 Open http://localhost:3000. Run the automated checks with `npm test`.
 
+The server automatically reads `.env` when it starts. If port 3000 is already
+in use, set `PORT=3001` in `.env` and open http://localhost:3001 instead.
+
 ## Included safeguards
 
 - API keys stay on the server; the browser never receives them.
