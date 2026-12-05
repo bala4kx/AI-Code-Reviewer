@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Code Reviewer</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>AI Code Reviewer</h1><p>Paste code to receive focused, structured feedback.</p><form id="review-form"><label>Filename <input id="filename" value="example.js" maxlength="120"></label><label>Language <select id="language"><option>javascript</option><option>typescript</option><option>python</option><option>java</option><option>go</option><option>plaintext</option></select></label><label>Code <textarea id="code" required spellcheck="false" placeholder="Paste code here…"></textarea></label><button>Review code</button></form><p id="status" role="status"></p><section id="results" hidden><h2>Review</h2><p id="summary"></p><div id="findings"></div></section></main><script src="app.js"></script></body>
+</html>
